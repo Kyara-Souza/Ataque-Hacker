@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise: O Vazamento do Fim do Mundo | Conscientização</title>
+    
+    <style>
+        /* Base */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9; 
+            color: #343a40;
+        }
+
+        /* Cabeçalho e Navegação */
+        header {
+            background: #dc3545; 
+            color: white;
+            padding: 2.5em 0;
+            text-align: center;
+        }
+        header h1 {
+            margin-top: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            background: #343a40; 
+            padding: 0.8em 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ffc107; 
+        }
+
+        /* Seções de Conteúdo */
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        section:nth-of-type(even) {
+            background-color: #e9ecef;
+        }
+
+        h2 {
+            color: #007bff; 
+            border-bottom: 3px solid #dc3545;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            font-size: 2em;
+        }
+        
+        /* Cards de Conteúdo */
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            flex: 1 1 300px; 
+            transition: transform 0.3s;
+        }
+        .card h3 {
+            color: #dc3545;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* Seção de Evidências */
+        .evidencia-container {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+            align-items: flex-start;
+        }
+        .evidencia-texto {
+            flex: 2;
+        }
+        .evidencia-fotos {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            min-width: 250px;
+        }
+        .evidencia-fotos img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .evidencia-lista li {
+            list-style-type: none;
+            margin-bottom: 15px;
+            padding: 10px;
+            border-left: 3px solid #007bff;
+            background-color: #f0f8ff;
+        }
+        .evidencia-lista li strong {
+            color: #007bff;
+        }
+
+        /* Lista de Proteção e Resposta (Demais estilos mantidos) */
+        .protecao-lista li {
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-left: 5px solid #28a745;
+            border-radius: 4px;
+            font-weight: bold;
+            list-style: none;
+        }
+        .resposta-passos li {
+            list-style-type: decimal;
+            margin-bottom: 15px;
+            font-weight: bold;
+            color: #007bff;
+        }
+        .resposta-passos p {
+            font-weight: normal;
+            color: #343a40;
+            margin-top: 5px;
+        }
+
+        /* Rodapé */
+        footer {
+            background: #212529;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Vazamento do Fim do Mundo: Impacto e Defesa</h1>
+        <p>Análise de Segurança do Maior Mega Vazamento de Dados do Brasil</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#o-que-e">O Vazamento</a>
+        <a href="#evidencias">Evidências</a>
+        <a href="#impacto">Dados Expostos</a>
+        <a href="#protecao">Como se Proteger</a>
+        <a href="#resposta">Ação em Caso de Fraude</a>
+    </nav>
+
+    <section id="inicio">
+        <h2>Início</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>O Alerta Nacional</h3>
+                <p>O *"Vazamento do Fim do Mundo"* expôs os dados cadastrais e pessoais de mais de 223 milhões de brasileiros (incluindo pessoas falecidas), tornando-se o maior incidente de segurança cibernética da história do país. Esta análise foca em como mitigar os riscos dessa exposição.</p>
+            </div>
+            <div class="card">
+                <h3>O Foco da Defesa</h3>
+                <p>Diferente do Ransomware, este vazamento facilita *golpes de Engenharia Social, Phishing e Fraudes*. Nossas recomendações visam blindar você contra essas táticas criminosas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="o-que-e">
+        <h2>O Que Aconteceu?</h2>
+        <div class="card">
+            <h3>Visão Geral do Incidente</h3>
+            <p>Em *janeiro de 2021*, uma base de dados gigantesca, contendo CPFs, nomes, endereços e outras informações críticas, foi disponibilizada publicamente na internet. A origem exata ainda é investigada, mas o estrago — a exposição massiva de dados pessoais — está feito.</p>
+            
+            <h3>O Risco do "Efeito Dominó"</h3>
+            <p>O problema não é apenas o dado isolado, mas a *combinação* deles. Um criminoso com seu nome, CPF e endereço pode criar perfis falsos muito convincentes para aplicar golpes de forma personalizada (Phishing).</p>
+        </div>
+    </section>
+
+    <section id="evidencias">
+        <h2>Evidências e Fontes Oficiais do Caso</h2>
+        
+        <div class="evidencia-container">
+            <div class="evidencia-texto">
+                <p>A gravidade do incidente foi confirmada por análises de empresas de segurança e pela mobilização de órgãos reguladores:</p>
+                <ul class="evidencia-lista">
+                    <li>
+                        <strong>Número Exposto:</strong> Mais de *223 Milhões de CPFs e 40 Milhões de CNPJs* foram expostos, um volume maior que a população total brasileira na época.
+                    </li>
+                    <li>
+                        <strong>Atuação da ANPD:</strong> A *Autoridade Nacional de Proteção de Dados (ANPD)* e o *Procon-SP* iniciaram investigações.
+                    </li>
+                    <li>
+                        <strong>Venda na Deep Web:</strong> O pacote de dados foi oferecido para venda e troca em fóruns clandestinos da Deep Web.
+                    </li>
+                </ul>
+                <p style="margin-top: 30px;">Essas informações comprovam a materialidade do vazamento e a necessidade urgente de medidas de proteção individual.</p>
+            </div>
+
+            <div class="evidencia-fotos">
+                <img src="Captura de tela 2025-10-07 111807.png" alt="Imagem de Gráfico ou Alerta sobre o Vazamento" title="Evidência 1: Impacto em números.">
+                
+                <img src="Captura de tela 2025-10-07 111822.png" alt="Imagem de notícia ou alerta de segurança sobre a ANPD" title="Evidência 2: Resposta de órgãos reguladores.">
+            </div>
+        </div>
+    </section>
+
+    <section id="impacto">
+        <h2>Dados Expostos e Consequências</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Dados Vazados (Exemplos)</h3>
+                <ul>
+                    <li>✅ *CPFs e CNPJs* (Informação cadastral básica)</li>
+                    <li>✅ *Nome Completo e Data de Nascimento*</li>
+                    <li>✅ *Endereços e Telefones*</li>
+                    <li>✅ *Informações de Crédito/Score* (em algumas bases)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Consequências Imediatas</h3>
+                <ul>
+                    <li>❌ *Golpes de Phishing Sofisticados*</li>
+                    <li>❌ *Fraude de Identidade (Abertura de contas/empréstimos)*</li>
+                    <li>❌ *Extorsão e Chantagem*</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="protecao">
+        <h2>Como Se Proteger e Mitigar os Riscos</h2>
+        <p style="font-size: 1.1em; color: #dc3545;">A melhor defesa é a higiene digital. Adote estas medidas para evitar que seus dados vazados sejam usados contra você:</p>
+        <ul class="protecao-lista">
+            <li>🛡 *Autenticação Multifator (MFA/2FA):* Ative a verificação em duas etapas em *TODAS* as suas contas importantes (e-mail, bancos, redes sociais).</li>
+            <li>🛡 *Senhas Únicas e Fortes:* Nunca reutilize senhas. Use um *Gerenciador de Senhas* para criar senhas complexas para cada serviço.</li>
+            <li>🛡 *Desconfie de Contatos Não Solicitados:* Nunca forneça dados pessoais (CPF, senha, código) por telefone, e-mail ou SMS. Você é quem deve iniciar o contato.</li>
+            <li>🛡 *Monitore seu CPF:* Use ferramentas de monitoramento de crédito para ser alertado sobre ações indevidas em seu nome.</li>
+        </ul>
+    </section>
+
+    <section id="resposta">
+        <h2>Ação em Caso de Suspeita de Fraude</h2>
+        <p>Se você suspeitar que seus dados vazados foram usados para aplicar um golpe ou fraude em seu nome, aja imediatamente:</p>
+        <ol class="resposta-passos">
+            <li>*Altere Senhas e MFA:*
+                <p>Troque imediatamente as senhas de todas as contas críticas e certifique-se de que o MFA está ativo.</p>
+            </li>
+            <li>*Entre em Contato com a Instituição:*
+                <p>Se a fraude ocorreu em um banco ou empresa, contate-os imediatamente pelo *canal oficial* para contestar a ação.</p>
+            </li>
+            <li>*Registre um Boletim de Ocorrência (B.O.):*
+                <p>Vá a uma Delegacia ou utilize a Delegacia Virtual do seu estado para registrar um B.O. por fraude ou crime cibernético. </p>
+            </li>
+        </ol>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 Análise Educacional de Segurança. Conteúdo para fins de conscientização e defesa digital.</p>
+    </footer>
+
+</body>
+</html>
